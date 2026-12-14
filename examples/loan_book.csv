@@ -1,0 +1,160 @@
+id,name,sector,class,ead,pd,lgd,maturity,rate,pool
+C001,Commercial real estate borrower 001 (BBB),Commercial real estate,corporate,3031000.0,0.0025,0.35,2,0.078,no
+C002,Commercial real estate borrower 002 (BBB),Commercial real estate,corporate,4166000.0,0.0025,0.35,3,0.078,no
+C003,Commercial real estate borrower 003 (BB),Commercial real estate,corporate,1948000.0,0.01,0.35,4,0.088,no
+C004,Commercial real estate borrower 004 (BB),Commercial real estate,corporate,2087000.0,0.01,0.35,1,0.088,no
+C005,Commercial real estate borrower 005 (CCC),Commercial real estate,corporate,3774000.0,0.15,0.35,2,0.108,no
+C006,Commercial real estate borrower 006 (BB),Commercial real estate,corporate,2843000.0,0.01,0.35,4,0.088,no
+C007,Commercial real estate borrower 007 (B),Commercial real estate,corporate,1810000.0,0.04,0.35,3,0.098,no
+C008,Commercial real estate borrower 008 (BBB),Commercial real estate,corporate,833000.0,0.0025,0.35,2,0.078,no
+C009,Commercial real estate borrower 009 (BB),Commercial real estate,corporate,4227000.0,0.01,0.35,2,0.088,no
+C010,Commercial real estate borrower 010 (A),Commercial real estate,corporate,4178000.0,0.0008,0.35,4,0.068,no
+C011,Commercial real estate borrower 011 (BBB),Commercial real estate,corporate,1413000.0,0.0025,0.35,3,0.078,no
+C012,Commercial real estate borrower 012 (BBB),Commercial real estate,corporate,2876000.0,0.0025,0.35,3,0.078,no
+C013,Commercial real estate borrower 013 (BBB),Commercial real estate,corporate,7370000.0,0.0025,0.35,2,0.078,no
+C014,Commercial real estate borrower 014 (B),Commercial real estate,corporate,1231000.0,0.04,0.35,2,0.098,no
+C015,Commercial real estate borrower 015 (BBB),Commercial real estate,corporate,1651000.0,0.0025,0.35,1,0.078,no
+C016,Commercial real estate borrower 016 (BB),Commercial real estate,corporate,5041000.0,0.01,0.35,2,0.088,no
+C017,Commercial real estate borrower 017 (BBB),Commercial real estate,corporate,1513000.0,0.0025,0.35,3,0.078,no
+C018,Commercial real estate borrower 018 (BBB),Commercial real estate,corporate,4021000.0,0.0025,0.35,2,0.078,no
+C019,Commercial real estate borrower 019 (BBB),Commercial real estate,corporate,14340000.0,0.0025,0.35,5,0.078,no
+C020,Commercial real estate borrower 020 (BB),Commercial real estate,corporate,31094000.0,0.01,0.35,3,0.088,no
+C021,Commercial real estate borrower 021 (BBB),Commercial real estate,corporate,4845000.0,0.0025,0.35,1,0.078,no
+C022,Commercial real estate borrower 022 (BB),Commercial real estate,corporate,1754000.0,0.01,0.35,4,0.088,no
+C023,Commercial real estate borrower 023 (A),Commercial real estate,corporate,1982000.0,0.0008,0.35,5,0.068,no
+C024,Commercial real estate borrower 024 (BBB),Commercial real estate,corporate,1603000.0,0.0025,0.35,3,0.078,no
+C025,Commercial real estate borrower 025 (CCC),Commercial real estate,corporate,1121000.0,0.15,0.35,2,0.108,no
+C026,Manufacturing borrower 026 (BB),Manufacturing,corporate,1204000.0,0.01,0.45,2,0.094,no
+C027,Manufacturing borrower 027 (BB),Manufacturing,corporate,1555000.0,0.01,0.45,1,0.094,no
+C028,Manufacturing borrower 028 (CCC),Manufacturing,corporate,2863000.0,0.15,0.45,4,0.114,no
+C029,Manufacturing borrower 029 (BB),Manufacturing,corporate,1429000.0,0.01,0.45,1,0.094,no
+C030,Manufacturing borrower 030 (A),Manufacturing,corporate,6124000.0,0.0008,0.45,5,0.074,no
+C031,Manufacturing borrower 031 (BBB),Manufacturing,corporate,2212000.0,0.0025,0.45,1,0.084,no
+C032,Manufacturing borrower 032 (A),Manufacturing,corporate,2169000.0,0.0008,0.45,3,0.074,no
+C033,Manufacturing borrower 033 (BB),Manufacturing,corporate,1406000.0,0.01,0.45,3,0.094,no
+C034,Manufacturing borrower 034 (BB),Manufacturing,corporate,2617000.0,0.01,0.45,4,0.094,no
+C035,Manufacturing borrower 035 (B),Manufacturing,corporate,3370000.0,0.04,0.45,2,0.104,no
+C036,Manufacturing borrower 036 (BB),Manufacturing,corporate,2137000.0,0.01,0.45,5,0.094,no
+C037,Manufacturing borrower 037 (BB),Manufacturing,corporate,4298000.0,0.01,0.45,4,0.094,no
+C038,Manufacturing borrower 038 (BBB),Manufacturing,corporate,590000.0,0.0025,0.45,5,0.084,no
+C039,Manufacturing borrower 039 (B),Manufacturing,corporate,2746000.0,0.04,0.45,4,0.104,no
+C040,Manufacturing borrower 040 (BBB),Manufacturing,corporate,3055000.0,0.0025,0.45,4,0.084,no
+C041,Manufacturing borrower 041 (A),Manufacturing,corporate,1082000.0,0.0008,0.45,3,0.074,no
+C042,Manufacturing borrower 042 (BB),Manufacturing,corporate,5334000.0,0.01,0.45,5,0.094,no
+C043,Manufacturing borrower 043 (BB),Manufacturing,corporate,7640000.0,0.01,0.45,3,0.094,no
+C044,Manufacturing borrower 044 (A),Manufacturing,corporate,3781000.0,0.0008,0.45,4,0.074,no
+C045,Manufacturing borrower 045 (A),Manufacturing,corporate,6262000.0,0.0008,0.45,5,0.074,no
+C046,Manufacturing borrower 046 (BBB),Manufacturing,corporate,2740000.0,0.0025,0.45,3,0.084,no
+C047,Manufacturing borrower 047 (BB),Manufacturing,corporate,2446000.0,0.01,0.45,4,0.094,no
+C048,Manufacturing borrower 048 (BBB),Manufacturing,corporate,4610000.0,0.0025,0.45,2,0.084,no
+C049,Manufacturing borrower 049 (A),Manufacturing,corporate,3614000.0,0.0008,0.45,2,0.074,no
+C050,Manufacturing borrower 050 (BBB),Manufacturing,corporate,1449000.0,0.0025,0.45,5,0.084,no
+C051,Healthcare borrower 051 (CCC),Healthcare,corporate,4448000.0,0.15,0.45,3,0.111,no
+C052,Healthcare borrower 052 (B),Healthcare,corporate,9163000.0,0.04,0.45,4,0.101,no
+C053,Healthcare borrower 053 (BB),Healthcare,corporate,1070000.0,0.01,0.45,5,0.091,no
+C054,Healthcare borrower 054 (BBB),Healthcare,corporate,4812000.0,0.0025,0.45,5,0.081,no
+C055,Healthcare borrower 055 (BB),Healthcare,corporate,1741000.0,0.01,0.45,1,0.091,no
+C056,Healthcare borrower 056 (BBB),Healthcare,corporate,10476000.0,0.0025,0.45,1,0.081,no
+C057,Healthcare borrower 057 (BBB),Healthcare,corporate,349000.0,0.0025,0.45,4,0.081,no
+C058,Healthcare borrower 058 (A),Healthcare,corporate,2689000.0,0.0008,0.45,2,0.071,no
+C059,Healthcare borrower 059 (B),Healthcare,corporate,1170000.0,0.04,0.45,1,0.101,no
+C060,Healthcare borrower 060 (BBB),Healthcare,corporate,3886000.0,0.0025,0.45,3,0.081,no
+C061,Healthcare borrower 061 (A),Healthcare,corporate,2914000.0,0.0008,0.45,2,0.071,no
+C062,Healthcare borrower 062 (BBB),Healthcare,corporate,2299000.0,0.0025,0.45,3,0.081,no
+C063,Healthcare borrower 063 (BB),Healthcare,corporate,4932000.0,0.01,0.45,1,0.091,no
+C064,Healthcare borrower 064 (BB),Healthcare,corporate,412000.0,0.01,0.45,2,0.091,no
+C065,Healthcare borrower 065 (A),Healthcare,corporate,4528000.0,0.0008,0.45,3,0.071,no
+C066,Healthcare borrower 066 (A),Healthcare,corporate,5302000.0,0.0008,0.45,1,0.071,no
+C067,Healthcare borrower 067 (BBB),Healthcare,corporate,21055000.0,0.0025,0.45,3,0.081,no
+C068,Healthcare borrower 068 (CCC),Healthcare,corporate,4530000.0,0.15,0.45,3,0.111,no
+C069,Healthcare borrower 069 (A),Healthcare,corporate,7634000.0,0.0008,0.45,2,0.071,no
+C070,Healthcare borrower 070 (B),Healthcare,corporate,1456000.0,0.04,0.45,1,0.101,no
+C071,Healthcare borrower 071 (BB),Healthcare,corporate,1256000.0,0.01,0.45,2,0.091,no
+C072,Healthcare borrower 072 (CCC),Healthcare,corporate,1777000.0,0.15,0.45,5,0.111,no
+C073,Healthcare borrower 073 (BB),Healthcare,corporate,11641000.0,0.01,0.45,4,0.091,no
+C074,Healthcare borrower 074 (BB),Healthcare,corporate,5884000.0,0.01,0.45,1,0.091,no
+C075,Healthcare borrower 075 (BBB),Healthcare,corporate,4567000.0,0.0025,0.45,1,0.081,no
+C076,Energy borrower 076 (BB),Energy,corporate,2123000.0,0.01,0.45,3,0.101,no
+C077,Energy borrower 077 (BBB),Energy,corporate,3507000.0,0.0025,0.45,3,0.091,no
+C078,Energy borrower 078 (BBB),Energy,corporate,6192000.0,0.0025,0.45,1,0.091,no
+C079,Energy borrower 079 (BB),Energy,corporate,2741000.0,0.01,0.45,1,0.101,no
+C080,Energy borrower 080 (BB),Energy,corporate,3092000.0,0.01,0.45,2,0.101,no
+C081,Energy borrower 081 (BB),Energy,corporate,763000.0,0.01,0.45,3,0.101,no
+C082,Energy borrower 082 (B),Energy,corporate,2657000.0,0.04,0.45,2,0.111,no
+C083,Energy borrower 083 (BBB),Energy,corporate,1605000.0,0.0025,0.45,2,0.091,no
+C084,Energy borrower 084 (BBB),Energy,corporate,2573000.0,0.0025,0.45,2,0.091,no
+C085,Energy borrower 085 (BBB),Energy,corporate,3068000.0,0.0025,0.45,3,0.091,no
+C086,Energy borrower 086 (BBB),Energy,corporate,4690000.0,0.0025,0.45,3,0.091,no
+C087,Energy borrower 087 (BBB),Energy,corporate,2720000.0,0.0025,0.45,5,0.091,no
+C088,Energy borrower 088 (BBB),Energy,corporate,4990000.0,0.0025,0.45,3,0.091,no
+C089,Energy borrower 089 (BB),Energy,corporate,2627000.0,0.01,0.45,4,0.101,no
+C090,Energy borrower 090 (BBB),Energy,corporate,1523000.0,0.0025,0.45,1,0.091,no
+C091,Energy borrower 091 (BB),Energy,corporate,1034000.0,0.01,0.45,3,0.101,no
+C092,Energy borrower 092 (BBB),Energy,corporate,1597000.0,0.0025,0.45,2,0.091,no
+C093,Energy borrower 093 (BBB),Energy,corporate,3366000.0,0.0025,0.45,4,0.091,no
+C094,Energy borrower 094 (B),Energy,corporate,1403000.0,0.04,0.45,4,0.111,no
+C095,Energy borrower 095 (BBB),Energy,corporate,2137000.0,0.0025,0.45,2,0.091,no
+C096,Energy borrower 096 (BBB),Energy,corporate,8530000.0,0.0025,0.45,1,0.091,no
+C097,Energy borrower 097 (A),Energy,corporate,13193000.0,0.0008,0.45,3,0.081,no
+C098,Energy borrower 098 (BBB),Energy,corporate,4596000.0,0.0025,0.45,5,0.091,no
+C099,Energy borrower 099 (B),Energy,corporate,13703000.0,0.04,0.45,5,0.111,no
+C100,Energy borrower 100 (BBB),Energy,corporate,4216000.0,0.0025,0.45,4,0.091,no
+C101,Agriculture borrower 101 (CCC),Agriculture,corporate,1020000.0,0.15,0.4,1,0.112,no
+C102,Agriculture borrower 102 (BB),Agriculture,corporate,862000.0,0.01,0.4,5,0.092,no
+C103,Agriculture borrower 103 (BB),Agriculture,corporate,3334000.0,0.01,0.4,5,0.092,no
+C104,Agriculture borrower 104 (BB),Agriculture,corporate,2016000.0,0.01,0.4,2,0.092,no
+C105,Agriculture borrower 105 (B),Agriculture,corporate,2871000.0,0.04,0.4,1,0.102,no
+C106,Agriculture borrower 106 (B),Agriculture,corporate,14419000.0,0.04,0.4,1,0.102,no
+C107,Agriculture borrower 107 (BBB),Agriculture,corporate,785000.0,0.0025,0.4,1,0.082,no
+C108,Agriculture borrower 108 (A),Agriculture,corporate,579000.0,0.0008,0.4,1,0.072,no
+C109,Agriculture borrower 109 (BBB),Agriculture,corporate,2660000.0,0.0025,0.4,5,0.082,no
+C110,Agriculture borrower 110 (A),Agriculture,corporate,906000.0,0.0008,0.4,1,0.072,no
+C111,Agriculture borrower 111 (B),Agriculture,corporate,2565000.0,0.04,0.4,5,0.102,no
+C112,Agriculture borrower 112 (CCC),Agriculture,corporate,1906000.0,0.15,0.4,4,0.112,no
+C113,Agriculture borrower 113 (BB),Agriculture,corporate,2239000.0,0.01,0.4,3,0.092,no
+C114,Agriculture borrower 114 (B),Agriculture,corporate,5392000.0,0.04,0.4,2,0.102,no
+C115,Agriculture borrower 115 (BB),Agriculture,corporate,6228000.0,0.01,0.4,1,0.092,no
+C116,Agriculture borrower 116 (A),Agriculture,corporate,3066000.0,0.0008,0.4,1,0.072,no
+C117,Agriculture borrower 117 (BB),Agriculture,corporate,16522000.0,0.01,0.4,3,0.092,no
+C118,Agriculture borrower 118 (A),Agriculture,corporate,2618000.0,0.0008,0.4,2,0.072,no
+C119,Agriculture borrower 119 (BBB),Agriculture,corporate,1485000.0,0.0025,0.4,3,0.082,no
+C120,Agriculture borrower 120 (BBB),Agriculture,corporate,3722000.0,0.0025,0.4,2,0.082,no
+C121,Agriculture borrower 121 (BBB),Agriculture,corporate,5118000.0,0.0025,0.4,5,0.082,no
+C122,Agriculture borrower 122 (B),Agriculture,corporate,26709000.0,0.04,0.4,3,0.102,no
+C123,Agriculture borrower 123 (BBB),Agriculture,corporate,3097000.0,0.0025,0.4,4,0.082,no
+C124,Agriculture borrower 124 (A),Agriculture,corporate,1089000.0,0.0008,0.4,3,0.072,no
+C125,Agriculture borrower 125 (B),Agriculture,corporate,9008000.0,0.04,0.4,2,0.102,no
+C126,Retail trade borrower 126 (BB),Retail trade,corporate,2285000.0,0.01,0.45,2,0.097,no
+C127,Retail trade borrower 127 (BB),Retail trade,corporate,1482000.0,0.01,0.45,4,0.097,no
+C128,Retail trade borrower 128 (B),Retail trade,corporate,4128000.0,0.04,0.45,3,0.107,no
+C129,Retail trade borrower 129 (BBB),Retail trade,corporate,2345000.0,0.0025,0.45,2,0.087,no
+C130,Retail trade borrower 130 (BB),Retail trade,corporate,1208000.0,0.01,0.45,2,0.097,no
+C131,Retail trade borrower 131 (BBB),Retail trade,corporate,5024000.0,0.0025,0.45,5,0.087,no
+C132,Retail trade borrower 132 (CCC),Retail trade,corporate,2233000.0,0.15,0.45,3,0.117,no
+C133,Retail trade borrower 133 (B),Retail trade,corporate,1619000.0,0.04,0.45,5,0.107,no
+C134,Retail trade borrower 134 (BB),Retail trade,corporate,1049000.0,0.01,0.45,1,0.097,no
+C135,Retail trade borrower 135 (BB),Retail trade,corporate,1597000.0,0.01,0.45,3,0.097,no
+C136,Retail trade borrower 136 (BBB),Retail trade,corporate,3604000.0,0.0025,0.45,2,0.087,no
+C137,Retail trade borrower 137 (A),Retail trade,corporate,1022000.0,0.0008,0.45,1,0.077,no
+C138,Retail trade borrower 138 (BBB),Retail trade,corporate,4248000.0,0.0025,0.45,1,0.087,no
+C139,Retail trade borrower 139 (BB),Retail trade,corporate,1479000.0,0.01,0.45,2,0.097,no
+C140,Retail trade borrower 140 (BBB),Retail trade,corporate,3210000.0,0.0025,0.45,3,0.087,no
+C141,Retail trade borrower 141 (BB),Retail trade,corporate,3524000.0,0.01,0.45,2,0.097,no
+C142,Retail trade borrower 142 (BB),Retail trade,corporate,4865000.0,0.01,0.45,4,0.097,no
+C143,Retail trade borrower 143 (BBB),Retail trade,corporate,396000.0,0.0025,0.45,3,0.087,no
+C144,Retail trade borrower 144 (CCC),Retail trade,corporate,7512000.0,0.15,0.45,1,0.117,no
+C145,Retail trade borrower 145 (BBB),Retail trade,corporate,4601000.0,0.0025,0.45,5,0.087,no
+C146,Retail trade borrower 146 (BBB),Retail trade,corporate,1035000.0,0.0025,0.45,5,0.087,no
+C147,Retail trade borrower 147 (A),Retail trade,corporate,3027000.0,0.0008,0.45,2,0.077,no
+C148,Retail trade borrower 148 (BBB),Retail trade,corporate,1571000.0,0.0025,0.45,2,0.087,no
+C149,Retail trade borrower 149 (A),Retail trade,corporate,3097000.0,0.0008,0.45,5,0.077,no
+C150,Retail trade borrower 150 (A),Retail trade,corporate,1547000.0,0.0008,0.45,3,0.077,no
+L01,Large commercial real estate borrower 1 (BB),Commercial real estate,corporate,45000000.0,0.01,0.35,5,0.088,no
+L02,Large energy borrower 2 (BB),Energy,corporate,38000000.0,0.01,0.45,5,0.101,no
+L03,Large manufacturing borrower 3 (BBB),Manufacturing,corporate,30000000.0,0.0025,0.45,5,0.084,no
+L04,Large retail trade borrower 4 (B),Retail trade,corporate,25000000.0,0.04,0.45,5,0.107,no
+P1,"Mortgages, prime pool",Consumer,mortgage,90000000.0,0.004,0.2,25,0.062,yes
+P2,"Mortgages, near-prime pool",Consumer,mortgage,35000000.0,0.02,0.25,25,0.071,yes
+P3,Credit cards,Consumer,revolving,30000000.0,0.045,0.8,1,0.22,yes
+P4,Auto loans,Consumer,retail,50000000.0,0.018,0.5,5,0.075,yes
+P5,Small business loans,Small business,retail,20000000.0,0.03,0.55,4,0.09,yes

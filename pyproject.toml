@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "credit-risk"
+version = "0.1.0"
+description = "Credit risk for a loan book: Basel IRB capital, a Monte Carlo portfolio loss model with expected shortfall contributions, CECL, and Merton default probabilities"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+keywords = ["credit-risk", "basel", "irb", "vasicek", "monte-carlo", "expected-shortfall", "cecl", "ifrs9", "merton", "banking", "finance"]
+
+[project.scripts]
+creditrisk = "creditrisk.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
