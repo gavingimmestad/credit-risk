@@ -16,6 +16,8 @@ from .portfolio import simulate
 
 def summary(loans: list[Loan], sector_corr: float = 0.5, scenarios: int = 200_000,
             seed: int = 7) -> dict:
+    if not any(loan.lgd for loan in loans):
+        raise ValueError("every loan has an lgd of 0, so there are no losses to model")
     result = simulate(loans, sector_corr, scenarios, CONFIDENCE, seed)
     ead = sum(loan.ead for loan in loans)
     classes = defaultdict(lambda: np.zeros(5))

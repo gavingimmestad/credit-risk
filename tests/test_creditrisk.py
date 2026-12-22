@@ -143,12 +143,36 @@ class BookTests(unittest.TestCase):
             path = os.path.join(tmp, "book.csv")
             header = "id,name,sector,class,ead,pd,lgd,maturity,rate,pool\n"
             for content in ("", "id,name\n1,x\n", header + "1,x,s,corporate,lots,0.01,0.4,2,0.07,no\n",
-                            header + "1,x,s,corporate,1,0.01,0.4,2,0.07,no\n" * 2):
+                            header + "1,x,s,corporate,1,0.01,0.4,2,0.07,no\n" * 2,
+                            header + "1,x,s,corporate,1,0.01,0.4,2,0.07\n",       # its last column is missing
+                            header + "1,x,s,corporate,1,0.01,0.4,2,0.07,ys\n",    # a pool or not?
+                            header + "1,x,s,corporate,1,0.01,0,2,0.07,no\n"):     # nothing to lose
                 with open(path, "w", encoding="utf-8") as handle:
                     handle.write(content)
                 with contextlib.redirect_stderr(io.StringIO()) as err:
                     self.assertEqual(main(["book", path]), 2)
                 self.assertIn("creditrisk:", err.getvalue())
+
+    def test_pool_is_yes_or_no_however_it_is_put(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "book.csv")
+            for text, pool in (("yes", True), ("Y", True), ("TRUE", True), ("no", False), ("N", False), ("", False)):
+                with open(path, "w", encoding="utf-8") as handle:
+                    handle.write("id,name,sector,class,ead,pd,lgd,maturity,rate,pool\n"
+                                 f"1,x,s,corporate,1,0.01,0.4,2,0.07,{text}\n")
+                self.assertIs(read_csv(path)[0].pool, pool, text)
+
+    def test_reads_what_excel_saves(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "book.csv")
+            with open(EXAMPLE, encoding="utf-8") as source, open(path, "w", encoding="utf-8-sig") as handle:
+                handle.write(source.read())      # "CSV UTF-8" starts with a byte order mark
+            self.assertEqual(read_csv(path), read_csv(EXAMPLE))
+            with open(path, "w", encoding="cp1252") as handle:      # plain "CSV", on Windows
+                handle.write("id,name,sector,class,ead,pd,lgd,maturity,rate,pool\n"
+                             "1,Müller,s,corporate,1,0.01,0.4,2,0.07,no\n")
+            with self.assertRaisesRegex(ValueError, "save it as CSV UTF-8"):
+                read_csv(path)
 
     def test_cli(self):
         out = io.StringIO()

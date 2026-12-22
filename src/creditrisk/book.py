@@ -61,9 +61,17 @@ class Loan:
         return capital(self.asset_class, self.pd, self.lgd, self.maturity) * self.ead
 
 
+# How spreadsheets put yes and no.
+YES_NO = {"yes": True, "y": True, "true": True, "1": True,
+          "no": False, "n": False, "false": False, "0": False, "": False}
+
+
 def read_csv(path: str) -> list[Loan]:
-    with open(path, newline="", encoding="utf-8") as handle:
-        rows = list(csv.DictReader(handle))
+    try:
+        with open(path, newline="", encoding="utf-8-sig") as handle:
+            rows = list(csv.DictReader(handle))
+    except UnicodeDecodeError:
+        raise ValueError(f"{path}: not UTF-8 text. In Excel, save it as CSV UTF-8") from None
     if not rows:
         raise ValueError(f"{path}: no loans")
     missing = set(COLUMNS) - set(rows[0])
@@ -72,11 +80,16 @@ def read_csv(path: str) -> list[Loan]:
     loans = []
     for line, row in enumerate(rows, start=2):
         try:
+            if None in row.values():
+                raise ValueError("too few columns")
+            pool = YES_NO.get(row["pool"].strip().lower())
+            if pool is None:
+                raise ValueError(f"pool is yes or no, not {row['pool']!r}")
             loans.append(Loan(id=row["id"], name=row["name"], sector=row["sector"],
                               asset_class=row["class"], ead=float(row["ead"]),
                               pd=float(row["pd"]), lgd=float(row["lgd"]),
                               maturity=float(row["maturity"]), rate=float(row["rate"]),
-                              pool=row["pool"].strip().lower() in ("1", "yes", "true")))
+                              pool=pool))
         except (TypeError, ValueError) as exc:
             raise ValueError(f"{path}, line {line}: {exc}") from None
     if len({loan.id for loan in loans}) != len(loans):
