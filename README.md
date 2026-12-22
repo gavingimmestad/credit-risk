@@ -87,7 +87,7 @@ With sectors half-correlated, diversification more than offsets the four big nam
 | `lgd` | Share of the exposure lost in a default |
 | `maturity` | Years left |
 | `rate` | Interest rate, for discounting CECL |
-| `pool` | `yes` for a pool of many small, alike loans, `no` for one borrower |
+| `pool` | `yes` for a pool of many small, alike loans, `no` or a blank for one borrower |
 
 ### As a library
 
